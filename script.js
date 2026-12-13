@@ -51,10 +51,19 @@ function handleCellClick(event) {
     clickedCell.textContent = currentPlayer;
     clickedCell.disabled = true;
 
+    // Check for winner
     if (checkWinner()) {
         return;
     }
 
+    // Check for draw
+    if (!gameState.includes("")) {
+        statusText.textContent = "It's a draw!";
+        gameActive = false;
+        return;
+    }
+
+    // Switch player
     currentPlayer = currentPlayer === "X" ? "O" : "X";
     statusText.textContent = `Player ${currentPlayer}'s turn`;
 }
