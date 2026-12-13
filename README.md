@@ -20,7 +20,7 @@ Players take turns marking the cells with X and O. The first player to get three
 
 ## Screenshot
 
-![XO Game Screenshot](screenshots/xo-game.png)
+![XO Game Screenshot](screenshots/xo-game.PNG)
 
 ## Live Demo
 <!-- Add your GitHub Pages link here -->
