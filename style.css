@@ -1,7 +1,11 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 
 >>>>>>> feature/game-logic
+=======
+
+>>>>>>> feature/win-check
 /* Basic page styling */
 
 * {
@@ -37,12 +41,15 @@ h1 {
     margin: 20px 0;
 }
 <<<<<<< HEAD
+<<<<<<< HEAD
 .board {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 10px;
     max-width: 300px;
 =======
+=======
+>>>>>>> feature/win-check
 
 /* Game board */
 
@@ -52,16 +59,23 @@ h1 {
     grid-template-rows: repeat(3, 90px);
     gap: 10px;
     width: 300px;
+<<<<<<< HEAD
 >>>>>>> feature/game-logic
+=======
+>>>>>>> feature/win-check
     margin: 25px auto;
 }
 
 .cell {
 <<<<<<< HEAD
+<<<<<<< HEAD
     width: 90px;
 =======
     width: 100%;
 >>>>>>> feature/game-logic
+=======
+    width: 100%;
+>>>>>>> feature/win-check
     height: 90px;
     font-size: 32px;
     font-weight: bold;
@@ -73,6 +87,7 @@ h1 {
 
     .cell:hover {
         background-color: #e8e8f0;
+<<<<<<< HEAD
         /* Basic page styling */
 
         * {
@@ -147,3 +162,22 @@ h1 {
             #restart:hover {
                 background-color: #555;
             }
+=======
+    }
+
+/* Restart button */
+
+#restart {
+    padding: 10px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+}
+
+    #restart:hover {
+        background-color: #555;
+    }
+>>>>>>> feature/win-check
