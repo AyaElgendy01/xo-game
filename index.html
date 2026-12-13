@@ -1,19 +1,33 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tic Tac Toe Game</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <main class="game-container">
         <h1>Tic Tac Toe</h1>
+
         <p class="description">
-    A classic two-player game. Get three marks in a row to win!
-</p>
+            A classic two-player game. Get three marks in a row to win!
+        </p>
 
         <p id="status">Player X's turn</p>
 
+        <!-- Scoreboard -->
+        <div class="scoreboard">
+            <h2>Scoreboard</h2>
+            <p>Player X Wins: <span id="scoreX">0</span></p>
+            <p>Player O Wins: <span id="scoreO">0</span></p>
+            <p>Draws: <span id="draws">0</span></p>
+        </div>
+
+        <!-- Game board -->
         <div class="board" id="board">
             <button class="cell" data-index="0"></button>
             <button class="cell" data-index="1"></button>
@@ -28,5 +42,8 @@
 
         <button id="restart">Restart Game</button>
     </main>
+
+    <!-- Connect JavaScript file -->
+    <script src="script.js"></script>
 </body>
 </html>
