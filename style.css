@@ -11,3 +11,24 @@ body {
     text-align: center;
 }
 
+.game-container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 25px;
+}
+
+h1 {
+    color: #333;
+    font-size: 36px;
+}
+
+.description {
+    color: #666;
+    font-size: 16px;
+}
+
+#status {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 20px 0;
+}
