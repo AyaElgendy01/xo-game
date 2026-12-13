@@ -1,0 +1,99 @@
+
+/* Basic page styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    text-align: center;
+}
+
+.game-container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 25px;
+}
+
+h1 {
+    color: #333;
+    font-size: 36px;
+}
+
+.description {
+    color: #666;
+    font-size: 16px;
+}
+
+#status {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+/* Game board */
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 90px);
+    gap: 10px;
+    width: 300px;
+    margin: 25px auto;
+}
+
+.cell {
+    width: 100%;
+    height: 90px;
+    font-size: 32px;
+    font-weight: bold;
+    border: 2px solid #333;
+    border-radius: 10px;
+    background-color: white;
+    cursor: pointer;
+}
+
+    .cell:hover {
+        background-color: #e8e8f0;
+    }
+
+/* Restart button */
+
+#restart {
+    padding: 10px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+}
+
+    #restart:hover {
+        background-color: #555;
+    }
+
+/* Scoreboard styling */
+
+.scoreboard {
+    background-color: white;
+    padding: 15px;
+    margin: 20px auto;
+    border-radius: 10px;
+    max-width: 300px;
+    border: 2px solid #333;
+}
+
+    .scoreboard h2 {
+        color: #333;
+        margin-top: 0;
+    }
+
+    .scoreboard p {
+        font-size: 16px;
+        color: #555;
+        font-weight: bold;
+    }
