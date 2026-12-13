@@ -23,7 +23,7 @@ Players take turns marking the cells with X and O. The first player to get three
 ![XO Game Screenshot](screenshots/xo-game.PNG)
 
 ## Live Demo
-<!-- Add your GitHub Pages link here -->
+[Play XO Game](https://ayaelgendy01.github.io/xo-game/)
 
 ## Installation
 1. Clone the repository.
